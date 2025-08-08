@@ -1,0 +1,26 @@
+<resources>
+    <string name="app_name">Todo List DB</string>
+    <string name="app_title">My Todo List</string>
+    <string name="add_task_button">Add Task</string>
+    <string name="edit_task_title">Edit Task</string>
+    <string name="add_task_title">Add New Task</string>
+    <string name="task_name_label">Task Name</string>
+    <string name="task_name_hint">e.g., Finish coursework</string>
+    <string name="deadline_label">Deadline</string>
+    <string name="duration_label">Duration (days)</string>
+    <string name="duration_hint">e.g., 3</string>
+    <string name="descriptions_label">Descriptions</string>
+    <string name="descriptions_hint">Enter details here...</string>
+    <string name="save_button">Save Task</string>
+    <string name="update_button">Update Task</string>
+    <string name="edit_button">Edit</string>
+    <string name="delete_button">Delete</string>
+    <string name="due_on_label">Due on:</string>
+    <string name="task_created_success">Task created successfully</string>
+    <string name="task_updated_success">Task updated successfully</string>
+    <string name="task_deleted_success">Task deleted</string>
+    <string name="task_status_updated">Task status updated</string>
+    <string name="error_fill_all_fields">Please fill in name and duration</string>
+    <string name="error_duration_must_be_number">Duration must be a valid number</string>
+    <string name="no_tasks_yet">No tasks yet. Add one!</string>
+</resources>
